@@ -8,6 +8,7 @@ import ProjectDetail from './pages/ProjectDetail';
 import Investors from './pages/Investors';
 import Staking from './pages/Staking';
 import Settings from './pages/Settings';
+import ComponentExamples from './examples/ComponentExamples';
 
 function App() {
   return (
@@ -21,6 +22,7 @@ function App() {
           <Route path="/investors" element={<Investors />} />
           <Route path="/staking" element={<Staking />} />
           <Route path="/settings" element={<Settings />} />
+          <Route path="/examples" element={<ComponentExamples />} />
         </Routes>
       </AppShell>
     </Router>

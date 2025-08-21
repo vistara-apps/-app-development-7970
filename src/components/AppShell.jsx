@@ -22,6 +22,7 @@ const AppShell = ({ children }) => {
     { name: 'Investors', href: '/investors', icon: Users },
     { name: 'Staking', href: '/staking', icon: Coins },
     { name: 'Settings', href: '/settings', icon: Settings },
+    { name: 'UI Examples', href: '/examples', icon: TrendingUp },
   ];
 
   const isCurrentPath = (path) => {
